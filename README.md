@@ -231,7 +231,7 @@ This academic project maps directly to real-world enterprise IAM and Physical Ac
 **Sai Koundinya Lanka**
 IAM & Access Management Enthusiast | SC-300 Aspirant
 📧 lankakoundinya2002@gmail.com
-🔗 [LinkedIn](https://www.linkedin.com/in/sai-koundiinya)
+🔗 [LinkedIn](https://www.linkedin.com/in/sai-koundinya-iam-engineer/)
 📍 Hyderabad, Telangana, India
 
 ---
